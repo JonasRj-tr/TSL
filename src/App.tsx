@@ -15,7 +15,8 @@ import {
   Mail,
   CheckCircle2,
   AlertTriangle,
-  Clock
+  Clock,
+  Star
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
@@ -146,6 +147,28 @@ const Hero = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.8 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true }}
+              transition={{ delay: 0.2 }}
+              className="flex items-center gap-3 bg-white/5 border border-white/10 px-4 py-2.5 rounded-2xl mb-8 backdrop-blur-md w-fit group hover:border-brand-primary/40 transition-colors shadow-xl"
+            >
+              <div className="flex items-center gap-0.5">
+                {[1, 2, 3, 4, 5].map((_, i) => (
+                  <Star key={i} size={14} className="fill-yellow-400 text-yellow-400 drop-shadow-[0_0_8px_rgba(255,215,0,0.4)]" />
+                ))}
+              </div>
+              <div className="h-4 w-px bg-white/20"></div>
+              <div className="flex items-center gap-2">
+                <span className="text-sm font-black text-white">4.9 / 5.0</span>
+                <span className="text-[10px] font-bold text-gray-400 uppercase tracking-tighter">Empresa Verificada no Google</span>
+                <div className="bg-blue-500 rounded-full p-0.5">
+                  <CheckCircle2 size={10} className="text-white fill-blue-500" />
+                </div>
+              </div>
+            </motion.div>
+            
             <div className="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-1 rounded-full mb-6">
               <span className="w-2 h-2 bg-brand-primary rounded-full"></span>
               <span className="text-[10px] text-gray-400 font-bold uppercase tracking-[0.2em]">Especialista em SPDA & Engenharia</span>
@@ -471,7 +494,11 @@ const Footer = () => {
                <span className="text-brand-primary">•</span>
                <span>CNPJ: 31.735.990/0001-30</span>
                <span className="text-brand-primary">•</span>
-               <span>Certificado ISO 9001</span>
+               <div className="flex items-center gap-1.5 text-white">
+                 <Star size={12} className="fill-yellow-400 text-yellow-400" />
+                 <span>4.9 Google Reviews</span>
+                 <CheckCircle2 size={12} className="text-blue-500" />
+               </div>
             </div>
           </div>
           <div>
