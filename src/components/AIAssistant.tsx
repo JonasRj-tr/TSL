@@ -82,7 +82,7 @@ export const AIAssistant = () => {
             initial={{ opacity: 0, y: 20, scale: 0.95 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.95 }}
-            className="fixed bottom-6 right-6 z-[60] w-[380px] h-[550px] bg-brand-dark border border-white/10 rounded-2xl shadow-3xl flex flex-col overflow-hidden backdrop-blur-xl"
+            className="fixed bottom-4 sm:bottom-6 right-4 sm:right-6 z-[60] w-[calc(100vw-2rem)] sm:w-[380px] h-[500px] sm:h-[550px] bg-brand-dark border border-white/10 rounded-2xl shadow-3xl flex flex-col overflow-hidden backdrop-blur-xl"
           >
             {/* Header */}
             <div className="p-4 bg-brand-primary flex justify-between items-center">

@@ -58,9 +58,9 @@ const Navbar = () => {
         <div className="flex justify-between items-center">
           <div className="flex-shrink-0 flex items-center">
             <img 
-              src="https://i.postimg.cc/SQV2Hr3j/Chat-GPT-Image-12-05-2026-18-01-09.png" 
+              src="https://i.postimg.cc/bN9RdkZG/Chat-GPT-Image-12-05-2026-18-33-46.png" 
               alt="TSL SOLUÇÕES Logo" 
-              className="h-14 w-auto drop-shadow-[0_0_15px_rgba(242,125,38,0.3)] transition-transform hover:scale-105"
+              className="h-10 md:h-14 w-auto drop-shadow-[0_0_15px_rgba(255,215,0,0.3)] transition-transform hover:scale-105 mix-blend-screen"
             />
           </div>
           
@@ -79,7 +79,7 @@ const Navbar = () => {
               href="https://wa.me/5511962624894" 
               target="_blank" 
               rel="noreferrer"
-              className="bg-brand-primary text-white px-5 py-2 rounded-sm font-bold text-xs uppercase tracking-wider hover:scale-105 transition-transform flex items-center gap-2 shadow-[0_0_20px_rgba(242,125,38,0.2)]"
+              className="bg-brand-primary text-white px-5 py-2 rounded-sm font-bold text-xs uppercase tracking-wider hover:scale-105 transition-transform flex items-center gap-2 shadow-[0_0_20px_rgba(255,215,0,0.2)]"
             >
               <MessageCircle size={16} />
               Orçamento Grátis
@@ -151,7 +151,7 @@ const Hero = () => {
               <span className="text-[10px] text-gray-400 font-bold uppercase tracking-[0.2em]">Especialista em SPDA & Engenharia</span>
             </div>
             <h1 className="text-4xl md:text-7xl font-black text-white leading-[1.1] mb-6">
-              Proteção <span className="text-brand-primary">Total</span> Contra<br/>Descargas Elétricas
+              Proteção contra <span className="text-brand-primary">descargas</span> atmosféricas
             </h1>
             <p className="text-lg text-gray-400 mb-8 max-w-lg leading-relaxed">
               Garantimos a segurança de condomínios e indústrias com as soluções mais avançadas em para-raios e adequação técnica conforme as normas NBR 5419.
@@ -159,7 +159,7 @@ const Hero = () => {
             <div className="flex flex-col sm:flex-row gap-4">
               <a 
                 href="#contact" 
-                className="inline-flex items-center justify-center gap-2 bg-brand-primary text-white px-8 py-4 rounded-sm font-bold text-xs uppercase tracking-widest hover:scale-105 transition-transform shadow-[0_0_30px_rgba(242,125,38,0.3)]"
+                className="inline-flex items-center justify-center gap-2 bg-brand-primary text-white px-8 py-4 rounded-sm font-bold text-xs uppercase tracking-widest hover:scale-105 transition-transform shadow-[0_0_30px_rgba(255,215,0,0.3)]"
               >
                 Solicitar Vistoria Grátis
                 <ChevronRight size={18} />
@@ -183,9 +183,9 @@ const Hero = () => {
             <div className="relative">
               <div className="absolute inset-0 bg-brand-primary/20 blur-[120px] rounded-full"></div>
               <img 
-                src="https://i.postimg.cc/SQV2Hr3j/Chat-GPT-Image-12-05-2026-18-01-09.png" 
+                src="https://i.postimg.cc/bN9RdkZG/Chat-GPT-Image-12-05-2026-18-33-46.png" 
                 alt="TSL Logo Big" 
-                className="relative z-10 w-full max-w-sm drop-shadow-[0_0_50px_rgba(242,125,38,0.2)] animate-bounce-slow"
+                className="relative z-10 w-full max-w-sm drop-shadow-[0_0_50px_rgba(255,215,0,0.2)] animate-bounce-slow mix-blend-screen"
               />
             </div>
           </motion.div>
@@ -198,7 +198,7 @@ const Hero = () => {
 const Services = () => {
   const services = [
     {
-      icon: <Zap className="text-brand-secondary" size={32} />,
+      icon: <Zap className="text-brand-primary" size={32} />,
       title: "Instalação de SPDA",
       description: "Projeto e instalação completa de Sistemas de Proteção contra Descargas Atmosféricas seguindo a NBR 5419:2015."
     },
@@ -218,7 +218,7 @@ const Services = () => {
       description: "Verificação da resistência ôhmica e de continuidade dos condutores com equipamentos calibrados."
     },
     {
-      icon: <AlertTriangle className="text-orange-500" size={32} />,
+      icon: <AlertTriangle className="text-yellow-500" size={32} />,
       title: "Adequação de Condomínios",
       description: "Modernização de sistemas antigos para atender às novas normas de segurança vigentes."
     },
@@ -414,7 +414,7 @@ const Contact = () => {
             viewport={{ once: true }}
             className="bg-white/5 backdrop-blur-xl p-8 md:p-12 rounded-3xl border border-white/10 shadow-2xl relative"
           >
-            <div className="absolute -top-6 -right-6 w-16 h-16 bg-brand-primary rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(242,125,38,0.5)] z-20">
+            <div className="absolute -top-6 -right-6 w-16 h-16 bg-brand-primary rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(255,215,0,0.5)] z-20">
               <Zap className="text-white" size={32} />
             </div>
             
@@ -440,7 +440,7 @@ const Contact = () => {
               <button 
                 type="button" 
                 onClick={() => window.open('https://wa.me/5511962624894', '_blank')} 
-                className="w-full bg-brand-primary text-white py-5 rounded-xl font-black text-xs uppercase tracking-[0.2em] hover:scale-105 transition-all shadow-[0_0_30px_rgba(242,125,38,0.2)] mt-4"
+                className="w-full bg-brand-primary text-white py-5 rounded-xl font-black text-xs uppercase tracking-[0.2em] hover:scale-105 transition-all shadow-[0_0_30px_rgba(255,215,0,0.2)] mt-4"
               >
                 Engenharia via WhatsApp
               </button>
@@ -454,20 +454,22 @@ const Contact = () => {
 
 const Footer = () => {
   return (
-    <footer className="bg-brand-dark text-gray-500 py-16 border-t border-white/5 relative z-10">
+    <footer className="bg-brand-dark text-gray-500 pt-16 pb-2 border-t border-white/5 relative z-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-4 gap-12 mb-16">
           <div className="col-span-2">
             <img 
-              src="https://i.postimg.cc/SQV2Hr3j/Chat-GPT-Image-12-05-2026-18-01-09.png" 
+              src="https://i.postimg.cc/bN9RdkZG/Chat-GPT-Image-12-05-2026-18-33-46.png" 
               alt="TSL Logo" 
-              className="h-16 mb-8 drop-shadow-[0_0_20px_rgba(242,125,38,0.4)] transition-all cursor-pointer"
+              className="h-16 mb-8 drop-shadow-[0_0_20px_rgba(255,215,0,0.4)] transition-all cursor-pointer mix-blend-screen"
             />
             <p className="max-w-md text-sm leading-relaxed mb-8">
               A TSL SOLUÇÕES é referência nacional em proteção contra descargas atmosféricas. Unimos rigor técnico com alta tecnologia para blindar o seu patrimônio.
             </p>
-            <div className="flex gap-4 uppercase tracking-[0.2em] text-[10px] font-black text-gray-400">
+            <div className="flex flex-wrap gap-4 uppercase tracking-[0.2em] text-[10px] font-black text-gray-400">
                <span>CREA-SP: 1293848-1</span>
+               <span className="text-brand-primary">•</span>
+               <span>CNPJ: 31.735.990/0001-30</span>
                <span className="text-brand-primary">•</span>
                <span>Certificado ISO 9001</span>
             </div>
@@ -581,7 +583,7 @@ export default function App() {
   const [showIntro, setShowIntro] = useState(true);
 
   return (
-    <div className="min-h-screen bg-brand-dark immersive-bg selection:bg-brand-primary selection:text-white">
+    <div className="min-h-screen bg-brand-dark immersive-bg selection:bg-brand-primary selection:text-white overflow-hidden">
       <AnimatePresence mode="wait">
         {showIntro ? (
           <Intro key="intro" onComplete={() => setShowIntro(false)} />
@@ -591,6 +593,7 @@ export default function App() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1 }}
+            className="w-full"
           >
             <Navbar />
             <Hero />
@@ -665,7 +668,7 @@ export default function App() {
                     </div>
                     
                     <div className="flex items-center gap-6 p-6 bg-white/5 rounded-2xl border border-white/10 backdrop-blur-md">
-                      <div className="w-16 h-16 bg-brand-primary flex items-center justify-center text-white rounded-xl shadow-[0_0_20px_rgba(242,125,38,0.3)]">
+                      <div className="w-16 h-16 bg-brand-primary flex items-center justify-center text-white rounded-xl shadow-[0_0_20px_rgba(255,215,0,0.3)]">
                          <Zap size={32} />
                       </div>
                       <div>

@@ -55,9 +55,9 @@ export const Intro = ({ onComplete }: { onComplete: () => void }) => {
           className="mb-8"
         >
           <img 
-            src="https://i.postimg.cc/SQV2Hr3j/Chat-GPT-Image-12-05-2026-18-01-09.png" 
+            src="https://i.postimg.cc/bN9RdkZG/Chat-GPT-Image-12-05-2026-18-33-46.png" 
             alt="TSL SOLUÇÕES" 
-            className="h-32 md:h-48 drop-shadow-[0_0_30px_rgba(242,125,38,0.4)]"
+            className="h-48 md:h-72 drop-shadow-[0_0_30px_rgba(255,215,0,0.4)] mix-blend-screen"
           />
         </motion.div>
 
@@ -85,7 +85,7 @@ export const Intro = ({ onComplete }: { onComplete: () => void }) => {
         
         <div className="w-full h-1 bg-white/5 rounded-full overflow-hidden border border-white/5">
           <motion.div 
-            className="h-full bg-brand-primary shadow-[0_0_15px_rgba(242,125,38,0.6)]"
+            className="h-full bg-brand-primary shadow-[0_0_15px_rgba(255,215,0,0.6)]"
             style={{ width: `${progress}%` }}
             transition={{ ease: "linear" }}
           />
