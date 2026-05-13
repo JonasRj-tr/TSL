@@ -22,6 +22,7 @@ import { motion, AnimatePresence } from 'motion/react';
 
 import { AIAssistant } from './components/AIAssistant';
 import { Intro } from './components/Intro';
+import Gallery from './components/Gallery';
 
 // --- Types ---
 interface Testimonial {
@@ -58,11 +59,17 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           <div className="flex-shrink-0 flex items-center">
-            <img 
-              src="https://i.postimg.cc/bN9RdkZG/Chat-GPT-Image-12-05-2026-18-33-46.png" 
-              alt="TSL SOLUÇÕES Logo" 
-              className="h-10 md:h-14 w-auto drop-shadow-[0_0_15px_rgba(255,215,0,0.3)] transition-transform hover:scale-105 mix-blend-screen"
-            />
+            <motion.div 
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.95 }}
+              className="relative group cursor-pointer"
+            >
+              <span className="text-xl md:text-2xl font-black tracking-tighter text-white flex items-center gap-1.5 pt-1">
+                <span className="bg-brand-primary text-brand-dark px-2 py-0.5 rounded-sm shadow-[0_0_20px_rgba(255,215,0,0.5)] transform -skew-x-12">TSL</span>
+                <span className="group-hover:text-brand-primary transition-colors duration-300 uppercase">Soluções</span>
+              </span>
+              <div className="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-primary group-hover:w-full transition-all duration-300 shadow-[0_0_10px_rgba(255,215,0,0.8)]"></div>
+            </motion.div>
           </div>
           
           {/* Desktop Menu */}
@@ -681,7 +688,7 @@ export default function App() {
                     </p>
                     <div className="space-y-6 mb-10">
                       {[
-                        "Equipe Técnica Certificada (NR-10 / Altura)",
+                        "Equipe Técnica Certificada (NR-10 / Elétrica)(Nr-35 / Altura)",
                         "Laudos assinados por Engenheiro Eletricista (ART)",
                         "Atendimento para Síndicos e Administradoras"
                       ].map((item, idx) => (
@@ -710,6 +717,7 @@ export default function App() {
             </section>
 
             <Testimonials />
+            <Gallery />
             <FAQ />
             <Contact />
             <Footer />
